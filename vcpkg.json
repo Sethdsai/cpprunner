@@ -1,0 +1,23 @@
+{
+  "name": "cpprunner",
+  "version": "0.1.0",
+  "description": "Fast async C++ HTTP web server framework",
+  "dependencies": [
+    {
+      "name": "boost-asio",
+      "version>=": "1.74.0"
+    },
+    {
+      "name": "boost-beast",
+      "version>=": "1.74.0"
+    },
+    {
+      "name": "boost-system",
+      "version>=": "1.74.0"
+    },
+    {
+      "name": "nlohmann-json",
+      "version>=": "3.10.0"
+    }
+  ]
+}
